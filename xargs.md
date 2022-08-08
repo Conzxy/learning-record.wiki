@@ -17,7 +17,7 @@ cat example.txt | xargs -n 1
 ```shell
 find . -name '*.sh' -print0 | xargs -0 grep echo
 ```
-## 替换内容
+## 替换subshell的命令字符串内容（定制command）
 通过`-I`选项可以用参数替换文本，实参列表需要用换行符分割
 ```shell
 find . -name '*.cc' | xargs -I ^ bash -c "echo -ne '\ne ^: '; grep -e 'main(.*)' ^"
